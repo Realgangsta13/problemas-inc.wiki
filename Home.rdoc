@@ -1,0 +1,11 @@
+Welcome to the problemas-inc wiki!
+android.hardware.audio.baja_latencia.xml
+android.hardware.audio.salida.xml
+android.hardware.audio.pro.xml
+android.hardware.biometrics.face.xml
+android.hardware.bluetooth.xml
+android.hardware.bluetooth_le.xml
+android.hardware.broadcastradio.xml
+android.hardware.cámara.ar.xml
+android.hardware.cámara.autofocus.xml
+android.hardware.camera.
